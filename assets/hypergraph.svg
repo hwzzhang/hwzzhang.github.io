@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 260" width="880" height="520" role="img" aria-labelledby="title description">
+  <title id="title">Three overlapping hyperedges on nine vertices</title>
+  <desc id="description">The blue hyperedge contains vertices 1, 2, 3 and 4. The orange hyperedge contains 3, 5, 6 and 7. The green hyperedge contains 4, 7, 8 and 9.</desc>
+  <rect width="440" height="260" fill="white"/>
+  <g stroke-width="3.3" fill-opacity=".18">
+    <path fill="#3590ef" stroke="#2471c3" d="M22 89C22 37 80 14 141 20C182 24 243 38 253 74C263 108 213 111 175 150C113 215 21 168 22 89Z"/>
+    <path fill="#f6a22f" stroke="#d97910" d="M418 89C418 37 360 14 299 20C258 24 197 38 187 74C177 108 227 111 265 150C327 215 419 168 418 89Z"/>
+    <path fill="#30b9a1" stroke="#148575" d="M80 151C80 91 158 108 220 139C282 108 360 91 360 151C360 197 310 244 220 244C130 244 80 197 80 151Z"/>
+  </g>
+  <g font-family="Georgia,serif" font-size="29" font-style="italic" font-weight="bold">
+    <text x="12" y="35" fill="#1559a2">e₁</text><text x="396" y="35" fill="#ad5704">e₂</text><text x="339" y="234" fill="#087161">e₃</text>
+  </g>
+  <g stroke="white" stroke-width="2.8" fill="#233e59">
+    <circle cx="67" cy="95" r="17"/><circle cx="137" cy="59" r="17"/><circle cx="220" cy="78" r="17"/>
+    <circle cx="124" cy="145" r="17"/><circle cx="303" cy="59" r="17"/><circle cx="373" cy="95" r="17"/>
+    <circle cx="316" cy="145" r="17"/><circle cx="177" cy="202" r="17"/><circle cx="263" cy="202" r="17"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="19" text-anchor="middle" font-weight="600" fill="white">
+    <text x="67" y="102">1</text><text x="137" y="66">2</text><text x="220" y="85">3</text>
+    <text x="124" y="152">4</text><text x="303" y="66">5</text><text x="373" y="102">6</text>
+    <text x="316" y="152">7</text><text x="177" y="209">8</text><text x="263" y="209">9</text>
+  </g>
+</svg>
